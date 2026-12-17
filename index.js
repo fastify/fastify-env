@@ -23,7 +23,7 @@ function fastifyEnv (fastify, opts, done) {
 }
 
 module.exports = fp(fastifyEnv, {
-  fastify: '5.x',
+  fastify: '6.x',
   name: '@fastify/env'
 })
 module.exports.default = fastifyEnv
