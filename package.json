@@ -1,6 +1,6 @@
 {
   "name": "@fastify/env",
-  "version": "7.0.1",
+  "version": "8.0.0-rc.0",
   "description": "Fastify plugin to check environment variables",
   "main": "index.js",
   "type": "commonjs",
